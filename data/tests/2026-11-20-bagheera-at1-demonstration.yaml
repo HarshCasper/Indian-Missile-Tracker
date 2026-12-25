@@ -1,0 +1,28 @@
+id: 2026-11-20-bagheera-at1-demonstration
+missile_id: bagheera-at1
+designation: Four-missile day and night demonstration
+date: "2026-11-20"
+site_id: pokhran-range
+outcome: success
+confidence: reported
+range_tested_km: null
+description: >-
+  Adani Defence & Aerospace reported firing four Bagheera AT1 missiles during
+  a demonstration at Pokhran. The company reported successful day and night
+  engagements, including a two-missile salvo and an aerial-target engagement.
+notes: >-
+  The manufacturer's 21 November release dates the demonstration to 20 November.
+  All four rounds are counted as one event.
+sources:
+  - title: Adani Defence Successfully Fires Four Anti-Tank Missiles in Pokhran Test Range
+    tier: industry
+    publisher: Adani Defence & Aerospace
+    date: "2026-11-21"
+    url: https://www.adani.com/newsroom/media-releases/adani-defence-successfully-fires-four-anti-tank-missiles-in-pokhran-test-range
+    accessed: "2026-12-25"
+  - title: "Bagheera roars at Pokhran: Adani Defence tests anti-tank missile system"
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-21"
+    url: https://www.indiatoday.in/india/story/adani-defence-tests-bagheera-anti-tank-missile-system-pokhran-video-3043980-2026-11-21
+    accessed: "2026-12-25"

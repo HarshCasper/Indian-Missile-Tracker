@@ -1,0 +1,27 @@
+id: 2026-11-12-chandipur-ssm-follow-up
+missile_id: chandipur-ssm-2026
+designation: Reported second private-sector flight
+date: "2026-11-12"
+site_id: itr-chandipur
+outcome: success
+confidence: reported
+range_tested_km: null
+description: >-
+  Indian defence publications reported a successful flight of a privately
+  developed short-range missile at Chandipur with DRDO range support.
+notes: >-
+  Both reports link the trial to a 3 November flight. The earlier missile's
+  identity is disputed. Neither report names the developer or gives a measured range.
+sources:
+  - title: Private Firm Conducts Second Surface to Surface Missile Test at Chandipur Range
+    tier: indian-news
+    publisher: Indian Defence Research Wing
+    date: "2026-11-12"
+    url: https://idrw.org/private-company-short-range-missile-test-chandipur/
+    accessed: "2026-12-25"
+  - title: Private-Firm Missile Completes Second Successful Flight Trial From The Integrated Test Range
+    tier: indian-news
+    publisher: Indian Defence News
+    date: "2026-11-12"
+    url: https://www.indiandefensenews.in/2026/11/private-firm-missile-completes-second.html
+    accessed: "2026-12-25"

@@ -1,0 +1,28 @@
+id: 2026-11-05-pralay-user-evaluation
+missile_id: pralay
+designation: User evaluation flight
+date: "2026-11-05"
+site_id: abdul-kalam-island
+outcome: success
+confidence: confirmed
+range_tested_km: null
+description: >-
+  DRDO launched Pralay from Dr APJ Abdul Kalam Island off Odisha during user
+  evaluation trials. The Ministry of Defence said data from the Integrated Test
+  Range at Chandipur confirmed that the flight met all its objectives.
+notes: >-
+  The Ministry identified Chandipur as the tracking range and did not disclose
+  the distance flown.
+sources:
+  - title: DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’
+    tier: pib
+    publisher: Press Information Bureau, Ministry of Defence
+    date: "2026-11-05"
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333276&lang=1&reg=3
+    accessed: "2026-12-25"
+  - title: "Pralay missile clears user trial, induction imminent: DRDO"
+    tier: indian-news
+    publisher: The New Indian Express
+    date: "2026-11-05"
+    url: https://www.newindianexpress.com/india/2026/Nov/05/pralay-missile-clears-user-trial-induction-imminent-drdo
+    accessed: "2026-12-25"

@@ -1,0 +1,27 @@
+id: 2026-11-23-jwala-mk1-flight-test
+missile_id: jwala-mk1
+designation: Counter-drone micro-missile flight test
+date: "2026-11-23"
+site_id: pokhran-range
+outcome: success
+confidence: reported
+range_tested_km: null
+description: >-
+  IG Defence reported a successful test firing of its JWALA Mk-1 counter-drone
+  micro-missile at Pokhran, Rajasthan. ThePrint dates the firing to 23 November.
+notes: >-
+  The reported success refers to the firing. The accounts do not establish a
+  live interception or the distance flown.
+sources:
+  - title: "India successfully test-fires JWALA MK-1: Small, cost-effective, smart anti-drone missile from pvt sector"
+    tier: indian-news
+    publisher: ThePrint
+    date: "2026-11-23"
+    url: https://theprint.in/defence/india-successfully-test-fires-jwala-mk-1-small-cost-effective-smart-anti-drone-missile-from-pvt-sector/3106401/
+    accessed: "2026-12-25"
+  - title: Boost to Atmanirbhar Bharat, India tests JWALA MK-1 counter-drone missile system
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-23"
+    url: https://www.indiatoday.in/defence/story/ig-defence-successfully-test-launches-jwala-mk-1-autonomous-counter-drone-missile-system-3045013-2026-11-23
+    accessed: "2026-12-25"

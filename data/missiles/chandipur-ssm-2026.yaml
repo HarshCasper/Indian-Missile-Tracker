@@ -1,0 +1,26 @@
+id: chandipur-ssm-2026
+name: Unidentified short-range SSM (Chandipur)
+category: surface-to-surface
+developer: Unnamed Indian company (reported)
+operators: ["Industry trials"]
+status: development
+confidence: reported
+description: >-
+  Reports of a 12 November 2026 flight at Chandipur describe a privately developed
+  short-range surface-to-surface missile. Neither the company nor the missile was named.
+notes: >-
+  Provisional catalog entry for the November series. The link to the 3 November
+  launch is disputed. No design range or measured flight distance is established.
+sources:
+  - title: Private Firm Conducts Second Surface to Surface Missile Test at Chandipur Range
+    tier: indian-news
+    publisher: Indian Defence Research Wing
+    date: "2026-11-12"
+    url: https://idrw.org/private-company-short-range-missile-test-chandipur/
+    accessed: "2026-12-25"
+  - title: Private-Firm Missile Completes Second Successful Flight Trial From The Integrated Test Range
+    tier: indian-news
+    publisher: Indian Defence News
+    date: "2026-11-12"
+    url: https://www.indiandefensenews.in/2026/11/private-firm-missile-completes-second.html
+    accessed: "2026-12-25"

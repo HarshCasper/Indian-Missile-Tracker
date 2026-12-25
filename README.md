@@ -1,6 +1,6 @@
 # Indian Missile Tracker
 
-An interactive globe and a database of Indian missile flight tests. It covers 365 tests across 48 systems between 1985 and 2026, put together from public reporting.
+An interactive globe and a database of Indian missile flight tests. It covers 371 test events across 53 catalog entries between 1985 and 2026, put together from public reporting.
 
 There isn't a single public record of these tests. What exists is scattered across news stories, government press notes, and think-tank writeups. This project pulls that together into one place, keeps it as plain text, and draws it on a map.
 
@@ -22,7 +22,9 @@ Figures in this area are often approximate or contested. India rarely publishes 
 
 ## Sourcing
 
-Every record carries its sources and a confidence rating. Sources are ranked: government releases first (PIB, MoD, DRDO, ISRO), then Indian outlets, then foreign press and think-tanks. Wikipedia counts as further reading and is never used as a citation. The build rejects a Wikipedia URL placed in any other tier.
+Every record carries its sources and a confidence rating. Sources are ranked: government releases first (PIB, MoD, DRDO, ISRO), then manufacturer releases, Indian outlets, and foreign press and think-tanks. Wikipedia counts as further reading and is never used as a citation. The build rejects a Wikipedia URL placed in any other tier.
+
+Counts refer to test events. A salvo or a trial series reported only as a group counts once. The November 2026 Chandipur series has a provisional catalog entry because the missile was not identified consistently.
 
 ## Views
 

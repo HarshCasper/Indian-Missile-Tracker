@@ -1,0 +1,26 @@
+id: jwala-mk1
+name: JWALA Mk-1
+aka: [JWALA MK-I, JWALA Mk1]
+category: surface-to-air
+range_class: SAM
+developer: IG Defence
+operators: ["Industry trials"]
+status: development
+range_km: { max: 5 }
+confidence: reported
+description: >-
+  IG Defence developed JWALA Mk-1 as a counter-drone micro-missile. The company
+  describes a maximum engagement range of 5 km.
+sources:
+  - title: "India successfully test-fires JWALA MK-1: Small, cost-effective, smart anti-drone missile from pvt sector"
+    tier: indian-news
+    publisher: ThePrint
+    date: "2026-11-23"
+    url: https://theprint.in/defence/india-successfully-test-fires-jwala-mk-1-small-cost-effective-smart-anti-drone-missile-from-pvt-sector/3106401/
+    accessed: "2026-12-25"
+  - title: Boost to Atmanirbhar Bharat, India tests JWALA MK-1 counter-drone missile system
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-23"
+    url: https://www.indiatoday.in/defence/story/ig-defence-successfully-test-launches-jwala-mk-1-autonomous-counter-drone-missile-system-3045013-2026-11-23
+    accessed: "2026-12-25"

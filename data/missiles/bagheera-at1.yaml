@@ -1,0 +1,26 @@
+id: bagheera-at1
+name: Bagheera AT1
+category: anti-tank
+range_class: ATGM
+developer: Adani Defence & Aerospace
+operators: ["Industry trials"]
+status: development
+range_km: { max: 8 }
+launch_platform: [armoured vehicle]
+confidence: reported
+description: >-
+  Adani Defence & Aerospace demonstrated this vehicle-mounted anti-tank guided
+  missile system at Pokhran. The manufacturer quotes an 8 km range against armour.
+sources:
+  - title: Adani Defence Successfully Fires Four Anti-Tank Missiles in Pokhran Test Range
+    tier: industry
+    publisher: Adani Defence & Aerospace
+    date: "2026-11-21"
+    url: https://www.adani.com/newsroom/media-releases/adani-defence-successfully-fires-four-anti-tank-missiles-in-pokhran-test-range
+    accessed: "2026-12-25"
+  - title: "Bagheera roars at Pokhran: Adani Defence tests anti-tank missile system"
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-21"
+    url: https://www.indiatoday.in/india/story/adani-defence-tests-bagheera-anti-tank-missile-system-pokhran-video-3043980-2026-11-21
+    accessed: "2026-12-25"

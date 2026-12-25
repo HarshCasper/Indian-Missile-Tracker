@@ -5,8 +5,9 @@ import { OUTCOME_INK, OUTCOME_LABEL, CATEGORY_COLORS, titleCase } from '../lib/c
 import { branchesForMissile, shortDeveloper } from '../lib/agency';
 import { NO_FOCUS, type Focus } from '../state/focus';
 
-const TIER_LABEL: Record<string, string> = {
+const TIER_LABEL: Record<Source['tier'], string> = {
   pib: 'PIB / official',
+  industry: 'Manufacturer',
   'indian-news': 'Indian press',
   'foreign-news': 'Foreign / analyst',
   'further-reading': 'Further reading',

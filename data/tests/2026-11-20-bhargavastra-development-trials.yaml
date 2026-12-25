@@ -1,0 +1,28 @@
+id: 2026-11-20-bhargavastra-development-trials
+missile_id: bhargavastra
+designation: "Micro-missile development trials (20–24 November)"
+date: "2026-11-20"
+site_id: pokhran-range
+outcome: success
+confidence: reported
+range_tested_km: null
+description: >-
+  Solar Defence and Aerospace reported that guided micro-missiles demonstrated
+  guidance and terminal homing against drones during its 20–24 November trials
+  at Pokhran. The company attributed the reported target hits to separate rocket firings.
+notes: >-
+  The date marks the start of the campaign. Public accounts do not specify the
+  dates or number of individual micro-missile launches. The series counts as one event.
+sources:
+  - title: "India's indigenous Bhargavastra counter-drone system clears trials at Pokhran"
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-26"
+    url: https://www.indiatoday.in/india/story/bhargavastra-counter-drone-system-completes-pokaran-development-trials-air-defence-3047615-2026-11-26
+    accessed: "2026-12-25"
+  - title: Indigenous counter swarm-drone system ‘Bhargavastra’ clears key trials in Pokhran
+    tier: indian-news
+    publisher: The Times of India
+    date: "2026-11-27"
+    url: https://timesofindia.indiatimes.com/defence/news/indigenous-counter-swarm-drone-system-bhargavastra-clears-key-trials-in-pokhran/articleshow/136227561.cms
+    accessed: "2026-12-25"

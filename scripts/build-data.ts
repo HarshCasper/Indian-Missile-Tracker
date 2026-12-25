@@ -201,7 +201,7 @@ const unsourcedTests = resolvedTests.filter((t) => t.needs_primary_source);
 if (unsourcedMissiles.length || unsourcedTests.length) {
   console.warn(
     `\n⚠ Sourcing: ${unsourcedMissiles.length} missile(s) and ${unsourcedTests.length} test(s) ` +
-      `have no primary (PIB / Indian / foreign news) source — only further-reading.`,
+      `have no primary (PIB / industry / Indian or foreign news) source — only further-reading.`,
   );
   for (const m of unsourcedMissiles) console.warn(`    missile  ${m.id}`);
   for (const t of unsourcedTests) console.warn(`    test     ${t.id}`);

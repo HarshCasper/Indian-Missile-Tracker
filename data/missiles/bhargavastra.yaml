@@ -1,0 +1,25 @@
+id: bhargavastra
+name: Bhargavastra
+category: surface-to-air
+range_class: SAM
+developer: Solar Defence and Aerospace Limited
+operators: ["Industry trials"]
+status: development
+launch_platform: [vehicle-mounted launcher]
+confidence: reported
+description: >-
+  Bhargavastra is a vehicle-mounted counter-drone system. It combines air-defence
+  rockets with guided micro-missiles. This entry covers the guided missiles.
+sources:
+  - title: "India's indigenous Bhargavastra counter-drone system clears trials at Pokhran"
+    tier: indian-news
+    publisher: India Today
+    date: "2026-11-26"
+    url: https://www.indiatoday.in/india/story/bhargavastra-counter-drone-system-completes-pokaran-development-trials-air-defence-3047615-2026-11-26
+    accessed: "2026-12-25"
+  - title: Indigenous counter swarm-drone system ‘Bhargavastra’ clears key trials in Pokhran
+    tier: indian-news
+    publisher: The Times of India
+    date: "2026-11-27"
+    url: https://timesofindia.indiatimes.com/defence/news/indigenous-counter-swarm-drone-system-bhargavastra-clears-key-trials-in-pokhran/articleshow/136227561.cms
+    accessed: "2026-12-25"

@@ -80,14 +80,13 @@ export const CONFIDENCE = ['confirmed', 'reported', 'disputed'] as const;
  * Source precedence, highest → lowest. Wikipedia (and other tertiary refs) may
  * ONLY be `further-reading`; they never count as a citation. Enforced below.
  *   pib            — Press Information Bureau / MoD / DRDO / ISRO official release
+ *   industry       — manufacturer's own release about a system or demonstration
  *   indian-news    — Indian outlets (The Hindu, PTI, Indian Express, ANI, …)
  *   foreign-news   — reputable foreign press / think-tanks (Reuters, Janes, CSIS, …)
  *   further-reading — Wikipedia & tertiary refs; de-emphasized, never a citation
  */
-export const SOURCE_TIERS = ['pib', 'indian-news', 'foreign-news', 'further-reading'] as const;
-
-/** Tiers that count as a real citation (everything except further-reading). */
-export const PRIMARY_TIERS = ['pib', 'indian-news', 'foreign-news'] as const;
+export const PRIMARY_TIERS = ['pib', 'industry', 'indian-news', 'foreign-news'] as const;
+export const SOURCE_TIERS = [...PRIMARY_TIERS, 'further-reading'] as const;
 
 /** Basis of a (possibly disputed) numeric/text claim. */
 export const CLAIM_BASES = ['official', 'assessed', 'reported', 'demonstrated'] as const;

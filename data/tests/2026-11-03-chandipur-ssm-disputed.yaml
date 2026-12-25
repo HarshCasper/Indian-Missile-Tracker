@@ -1,0 +1,53 @@
+id: 2026-11-03-chandipur-ssm-disputed
+missile_id: chandipur-ssm-2026
+designation: Chandipur flight (Pralay attribution disputed)
+date: "2026-11-03"
+site_id: itr-chandipur
+outcome: success
+confidence: disputed
+range_tested_km: null
+description: >-
+  Indian outlets reported a successful launch at Chandipur on 3 November. Early
+  reports named Pralay. Subsequent coverage described this as the first flight
+  of an unnamed, privately developed surface-to-surface missile.
+notes: >-
+  Counted once because the reports do not establish two distinct launches that
+  day. The Ministry of Defence confirmed a separate Pralay test on 5 November
+  from Abdul Kalam Island. The disputed identity and distance are excluded from
+  Pralay's flight history and the map geometry.
+sources:
+  - &early
+    title: Pralay missile by DRDO successfully tested in Odisha
+    tier: indian-news
+    publisher: Mathrubhumi
+    date: "2026-11-03"
+    url: https://www.mathrubhumi.com/technology/defence/pralay-missile-drdo-successful-test-odisha-ms6tvo00
+    accessed: "2026-12-25"
+  - &later
+    title: Private Firm Conducts Second Surface to Surface Missile Test at Chandipur Range
+    tier: indian-news
+    publisher: Indian Defence Research Wing
+    date: "2026-11-12"
+    url: https://idrw.org/private-company-short-range-missile-test-chandipur/
+    accessed: "2026-12-25"
+  - title: Reports describe a Pralay missile test off Odisha; official details remain awaited
+    tier: indian-news
+    publisher: DeepTech India
+    date: "2026-11-04"
+    url: https://thedeeptech.in/article/reports-describe-a-pralay-missile-test-off-odisha-official-details-remain-awaited
+    accessed: "2026-12-25"
+  - title: DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’
+    tier: pib
+    publisher: Press Information Bureau, Ministry of Defence
+    date: "2026-11-05"
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333276&lang=1&reg=3
+    accessed: "2026-12-25"
+claims:
+  - field: missile_identity
+    basis: reported
+    text: Pralay
+    source: *early
+  - field: missile_identity
+    basis: reported
+    text: Unnamed private-sector missile
+    source: *later

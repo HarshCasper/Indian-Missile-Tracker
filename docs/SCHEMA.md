@@ -20,7 +20,7 @@ Common principles:
 | `title`     | string | required                               |
 | `url`       | string | optional (omit for books/offline refs) |
 | `publisher` | string | e.g. "PIB", "The Hindu", "Reuters"     |
-| `tier`      | enum   | **required** — `pib` \| `indian-news` \| `foreign-news` \| `further-reading` |
+| `tier`      | enum   | **required** — `pib` \| `industry` \| `indian-news` \| `foreign-news` \| `further-reading` |
 | `date`      | string | publication date, ISO `YYYY[-MM[-DD]]` |
 | `accessed`  | string | when the page was last checked, ISO    |
 
@@ -29,9 +29,10 @@ Common principles:
 `tier` encodes precedence, highest → lowest:
 
 1. **`pib`** — Press Information Bureau / MoD / DRDO / ISRO official releases.
-2. **`indian-news`** — Indian outlets (The Hindu, PTI, Indian Express, ANI, …).
-3. **`foreign-news`** — reputable foreign press / think-tanks (Reuters, Janes, CSIS, NTI, …).
-4. **`further-reading`** — Wikipedia & other tertiary refs. **Never a citation.**
+2. **`industry`** — a manufacturer's own release. Attribute performance claims to the company.
+3. **`indian-news`** — Indian outlets (The Hindu, PTI, Indian Express, ANI, …).
+4. **`foreign-news`** — reputable foreign press / think-tanks (Reuters, Janes, CSIS, NTI, …).
+5. **`further-reading`** — Wikipedia & other tertiary refs. **Never a citation.**
 
 Hard rule (schema-enforced): any source whose `url` is on `wikipedia.org` **must** be
 `tier: further-reading`. A record whose only sources are `further-reading` has no

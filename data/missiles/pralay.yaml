@@ -1,0 +1,28 @@
+id: pralay
+name: Pralay
+category: surface-to-surface
+range_class: SRBM
+developer: DRDO (Research Centre Imarat and partner laboratories)
+operators: ["DRDO (user evaluation)"]
+status: development
+range_km: { min: 150, max: 500 }
+propulsion: solid
+launch_platform: [mobile launcher]
+first_test: "2021-12-22"
+confidence: confirmed
+description: >-
+  Pralay is a short-range, quasi-ballistic missile developed by DRDO. The Ministry
+  of Defence described the November 2026 flight as a user evaluation ahead of induction.
+sources:
+  - title: DRDO conducts maiden launch of indigenously developed new generation surface-to-surface missile ‘Pralay’
+    tier: pib
+    publisher: Press Information Bureau, Ministry of Defence
+    date: "2021-12-22"
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1784136
+    accessed: "2026-12-25"
+  - title: DRDO conducts successful flight-test of quasi-ballistic missile ‘Pralay’
+    tier: pib
+    publisher: Press Information Bureau, Ministry of Defence
+    date: "2026-11-05"
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333276&lang=1&reg=3
+    accessed: "2026-12-25"

@@ -13,6 +13,7 @@ export const SERVICE_BRANCHES = [
   'Indian Air Force',
   'Strategic Forces Command',
   'DRDO trials',
+  'Industry trials',
 ] as const;
 
 export type ServiceBranch = (typeof SERVICE_BRANCHES)[number];
@@ -25,6 +26,7 @@ export function branchesFor(operators: string[] | undefined): ServiceBranch[] {
     if (o.includes('navy')) s.add('Indian Navy');
     if (o.includes('air force')) s.add('Indian Air Force');
     if (o.includes('strategic forces')) s.add('Strategic Forces Command');
+    if (o === 'industry trials') s.add('Industry trials');
   }
   if (s.size === 0) s.add('DRDO trials');
   return [...s];
