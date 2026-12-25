@@ -31,24 +31,38 @@ description: >-
 claims:
   - field: range_km
     basis: reported
-    value: 350
-    note: Reported strike range 300-350 km
-    source:
-      title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI
+    value: 300
+    source: &armyRecognition
+      title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI fighter jet
       tier: foreign-news
       publisher: Army Recognition
       url: >-
-        https://www.armyrecognition.com/news/aerospace-news/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
+        https://www.armyrecognition.com/archives/archives-aerospace-defense/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
+      date: "2024-06-03"
+      accessed: "2026-12-25"
+  - field: range_km
+    basis: reported
+    value: 350
+    source: &economicTimes
+      title: India successfully test-fires Rudra-II air-to-surface missile from Su-30 fighter jet
+      tier: indian-news
+      publisher: The Economic Times
+      url: >-
+        https://economictimes.indiatimes.com/news/defence/india-successfully-test-fires-rudra-ii-air-to-surface-missile-from-su-30-fighter-jet/articleshow/110538191.cms
+      date: "2024-05-29"
+      accessed: "2026-12-25"
   - field: speed_mach
     basis: reported
     value: 5.5
     note: Reported max speed ~Mach 5.5 (PIB release does not state speed)
-    source:
-      title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI
-      tier: foreign-news
-      publisher: Army Recognition
+    source: &businessLine
+      title: DRDO successfully test fires RudraM-II missile from Su-30 MK-I jet
+      tier: indian-news
+      publisher: BusinessLine
       url: >-
-        https://www.armyrecognition.com/news/aerospace-news/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
+        https://www.thehindubusinessline.com/news/drdo-successfully-test-fires-rudram-ii-missile-from-su-30-mk-i-jet/article68228734.ece
+      date: "2024-05-29"
+      accessed: "2026-12-25"
 sources:
   - title: >-
       RudraM-II air-to-surface missile successfully flight-tested by DRDO from Su-30 MK-I off the
@@ -65,11 +79,9 @@ sources:
     date: "2024-05-29"
     url: >-
       https://www.newsonair.gov.in/drdo-successfully-flight-tested-rudram-ii-air-to-surface-missile-from-su-30-mk-i-platform-of-iaf
-  - title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI
-    tier: foreign-news
-    publisher: Army Recognition
-    url: >-
-      https://www.armyrecognition.com/news/aerospace-news/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
+  - *economicTimes
+  - *businessLine
+  - *armyRecognition
 confidence: confirmed
 notes: >-
   PIB confirms 29 May 2024 maiden flight test and air-to-surface role; range/payload/speed figures

@@ -27,43 +27,32 @@ description: >-
   has not yet undergone a public flight test.
 claims:
   - field: range_km
-    value: 5000
+    min: 5000
+    max: 6000
     basis: reported
-    text: >-
-      Operational range reported at 5,000-6,000 km, confirmed by a former scientist at the Kerala
-      Spacepark foundation event in June 2025.
-    source:
+    note: >-
+      Both reports attribute this estimate to a former scientist speaking at the Kerala
+      Spacepark event in June 2025. Army Recognition assigns the higher 6,000–8,000 km
+      estimate to the K-6.
+    source: &armyRecognition
       title: >-
         India completes development of K-5 nuclear ballistic missile to expand submarine strike
         range
       tier: foreign-news
       publisher: Army Recognition
       url: >-
-        https://www.armyrecognition.com/news/navy-news/2025/india-completes-development-of-k-5-nuclear-ballistic-missile-to-expand-submarine-strike-range
-  - field: range_km
-    value: 6000
-    basis: assessed
-    text: Some analysts assess a range as high as 6,000-8,000 km depending on payload weight.
-    source:
-      title: DRDO Completes K-5 Nuclear Missile Development
-      tier: foreign-news
-      publisher: Raksha Anirveda
-      url: >-
-        https://raksha-anirveda.com/drdo-successfully-completes-development-of-k-5-nuclear-ballistic-missile/
+        https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/india-completes-development-of-k-5-nuclear-ballistic-missile-to-expand-submarine-strike-range
+      date: "2025-07-03"
+      accessed: "2026-12-25"
 sources:
-  - title: India completes development of K-5 nuclear ballistic missile to expand submarine strike range
-    tier: foreign-news
-    publisher: Army Recognition
-    url: >-
-      https://www.armyrecognition.com/news/navy-news/2025/india-completes-development-of-k-5-nuclear-ballistic-missile-to-expand-submarine-strike-range
-    date: "2025-07-01"
-    accessed: "2026-06-16"
-  - title: DRDO Completes K-5 Nuclear Missile Development
-    tier: foreign-news
+  - *armyRecognition
+  - title: DRDO Successfully Completes Development of K-5 Nuclear Ballistic Missile
+    tier: indian-news
     publisher: Raksha Anirveda
     url: >-
       https://raksha-anirveda.com/drdo-successfully-completes-development-of-k-5-nuclear-ballistic-missile/
-    accessed: "2026-06-16"
+    date: "2025-07-05"
+    accessed: "2026-12-25"
   - title: K-5 (ballistic missile)
     tier: further-reading
     publisher: Wikipedia

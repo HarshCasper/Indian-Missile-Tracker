@@ -12,13 +12,14 @@ confidence: reported
 notes: >-
   Launched at sea from INS Kolkata (Arabian Sea), not from one of the listed coastal ranges, so
   site_id is null. Barak-8 / MRSAM / LRSAM is a joint DRDO-IAI (Israel Aerospace Industries)
-  programme. Reported by Defense Industry Daily and SP's Naval Forces.
+  programme. The Hindu quotes the Indian Navy's statement on the interception.
 sources:
-  - title: India & Israel's Barak-8 SAM Development Project(s)
-    tier: foreign-news
-    publisher: Defense Industry Daily
-    url: https://www.defenseindustrydaily.com/india-israel-introducing-mr-sam-03461/
-    accessed: "2026-06-16"
+  - title: Navy successfully launches long-range air defence missile Barak NG
+    tier: indian-news
+    publisher: The Hindu
+    url: https://www.thehindu.com/news/national/navys-long-range-air-defence-missile-completes-maiden-launch/article8045130.ece
+    date: "2015-12-30"
+    accessed: "2026-12-25"
   - title: BARAK-8 – Advanced Air & Missile Defence System
     tier: indian-news
     publisher: SP's Naval Forces

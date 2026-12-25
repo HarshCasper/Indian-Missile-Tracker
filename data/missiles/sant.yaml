@@ -32,13 +32,16 @@ description: >-
 claims:
   - field: range_km
     basis: reported
-    value: 20
-    note: Reported range ~10-20 km depending on source; PIB 2021 release notes 'safe stand-off range'
-    source:
-      title: Stand-Off Anti-Tank (SANT) Missile successfully test-fired
+    min: 15
+    max: 20
+    note: Reported range in coverage of the October 2020 trial.
+    source: &sant2020
+      title: "SANT Missile Successfully Test-Fired: Here's What You Must Know"
       tier: indian-news
-      publisher: IASbaba
-      url: https://iasbaba.com/2020/10/stand-off-anti-tank-sant-missile-successfully-test-fired/
+      publisher: Indian Defence News
+      url: https://www.indiandefensenews.in/2020/10/sant-missile-successfully-test-fired.html
+      date: "2020-10-24"
+      accessed: "2026-12-25"
   - field: range_km
     basis: reported
     value: 10
@@ -54,6 +57,7 @@ sources:
     publisher: PIB / Ministry of Defence
     date: "2021-12-11"
     url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1780481
+  - *sant2020
   - title: India Successfully Tests Indigenous Stand-Off Anti-Tank Missile
     tier: foreign-news
     publisher: The Defense Post

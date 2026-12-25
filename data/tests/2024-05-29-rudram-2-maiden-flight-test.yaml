@@ -25,38 +25,35 @@ notes: >-
   design/capability values, not a demonstrated flown range in this test.
 claims:
   - field: range_km
-    text: Strike range stated as 300-350 km (design/capability, not the distance flown in this test)
-    min: 300
-    max: 350
+    text: Strike range cited as 350 km (design/capability)
+    value: 350
     basis: reported
     note: >-
       Capability figure cited by media; the official MoD/DRDO/PIB release did not state a flown
       range for the test.
-    source:
-      title: >-
-        India successfully tests anti-radiation indigenously developed Air to Surface RudraM-II
-        missile
+    source: &economicTimes
+      title: India successfully test-fires Rudra-II air-to-surface missile from Su-30 fighter jet
       url: >-
-        https://www.indiatvnews.com/news/india/india-successfully-tests-rudram-ii-anti-radiation-indigenously-developed-air-to-surface-missile-2024-05-29-934100
-      publisher: India TV
+        https://economictimes.indiatimes.com/news/defence/india-successfully-test-fires-rudra-ii-air-to-surface-missile-from-su-30-fighter-jet/articleshow/110538191.cms
+      publisher: The Economic Times
       tier: indian-news
       date: "2024-05-29"
-      accessed: "2026-06-16"
+      accessed: "2026-12-25"
   - field: range_km
     text: Strike range cited as 300 km (design/capability)
     value: 300
     basis: reported
     note: Foreign-press capability figure; not a flown range for this test.
-    source:
+    source: &armyRecognition
       title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI fighter jet
       url: >-
-        https://www.armyrecognition.com/news/aerospace-news/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
+        https://www.armyrecognition.com/archives/archives-aerospace-defense/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
       publisher: Army Recognition
       tier: foreign-news
-      date: "2024-05-29"
-      accessed: "2026-06-16"
+      date: "2024-06-03"
+      accessed: "2026-12-25"
   - field: speed_mach
-    text: Terminal speed cited around Mach 5.5 (design/capability)
+    text: Maximum speed cited around Mach 5.5 (design/capability)
     value: 5.5
     basis: reported
     note: >-
@@ -64,7 +61,7 @@ claims:
       figures conflict: India TV's May 2024 report stated 'twice the speed of sound' (~Mach 2), so
       the Mach 5.5 value is not consistently reported and is treated as a disputed capability
       figure.
-    source:
+    source: &swarajya
       title: >-
         Indigenous RudraM-II Missile Hits Target With Pin-Point Accuracy During DRDO-IAF
         Flight-Tests Off Odisha
@@ -72,8 +69,8 @@ claims:
         https://swarajyamag.com/defence/indigenous-rudram-ii-missile-hits-target-with-pin-point-accuracy-during-drdo-iaf-flight-tests-off-odisha
       publisher: Swarajya
       tier: indian-news
-      date: "2026-06-02"
-      accessed: "2026-06-16"
+      date: "2026-06-03"
+      accessed: "2026-12-25"
 sources:
   - title: >-
       RudraM-II air-to-surface missile successfully flight-tested by DRDO from Su-30 MK-I off the
@@ -101,10 +98,6 @@ sources:
     tier: indian-news
     date: "2024-05-29"
     accessed: "2026-06-16"
-  - title: India successfully tests Rudram-II air-to-surface missile from Su-30 MKI fighter jet
-    url: >-
-      https://www.armyrecognition.com/news/aerospace-news/2024/india-successfully-tests-rudram-ii-air-to-surface-missile-from-su-30-mki-fighter-jet
-    publisher: Army Recognition
-    tier: foreign-news
-    date: "2024-05-29"
-    accessed: "2026-06-16"
+  - *economicTimes
+  - *swarajya
+  - *armyRecognition

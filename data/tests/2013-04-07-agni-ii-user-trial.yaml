@@ -9,22 +9,26 @@ confidence: confirmed
 site_id: abdul-kalam-island
 range_tested_km: 2000
 description: >-
-  Successful Army training trial of the Agni-II from Wheeler Island at ~10:20 IST. The ~660-second
-  flight achieved full ~2,000 km range, splashing down at the designated Bay of Bengal target.
-  Reported to have validated an improved navigation system for better accuracy.
+  The Army's Strategic Forces Command conducted a successful Agni-II training trial from
+  Wheeler Island. The flight lasted more than ten minutes and covered approximately
+  2,000 km before splashdown in the designated area in the Bay of Bengal.
 notes: >-
-  Army user/training trial; CSIS calls the 7 April 2013 trial a total success. Outcome+approx. range
-  corroborated by CSIS Missile Threat and contemporary Indian reporting. New-navigation-system claim
-  is reported, not officially confirmed.
+  BusinessLine reported a launch around 10:20 IST and The Hindu gave 10:25 IST.
 sources:
   - title: Agni-II
     tier: foreign-news
     publisher: CSIS Missile Threat
     url: https://missilethreat.csis.org/missile/agni-2/
     accessed: "2026-06-16"
-  - title: Nuclear Capable Agni-II Missile (April 2013 trial)
+  - title: Agni-II missile successfully test fired
     tier: indian-news
-    publisher: Examrace
-    url: https://www.examrace.com/Current-Affairs/2013/Nuclear-Capable-Agni-II-Missile.html
+    publisher: The Hindu
+    url: https://www.thehindu.com/news/national/Agni-II-missile-successfully-test-fired/article12188849.ece
     date: "2013-04-07"
-    accessed: "2026-06-16"
+    accessed: "2026-12-25"
+  - title: Nuclear capable Agni-II missile successfully test-fired
+    tier: indian-news
+    publisher: BusinessLine
+    url: https://www.thehindubusinessline.com/news/Nuclear-capable-Agni-II-missile-successfully-test-fired/article20599360.ece
+    date: "2013-04-07"
+    accessed: "2026-12-25"

@@ -11,13 +11,12 @@ range_tested_km: 0
 description: >-
   Maiden flight test of the Nirbhay subsonic cruise missile from a road-mobile launcher at Launch
   Complex-3 of the ITR, Chandipur. Lift-off, booster separation and wing deployment succeeded, but
-  roughly 15-17 minutes into flight the missile deviated from its planned path; mission controllers
+  within 20 minutes the missile deviated from its planned path; mission controllers
   terminated the trial for coastal safety and the missile crashed near the Odisha coast
   (Jagatsinghpur district).
 notes: >-
-  Launched from Launch Complex-3, ITR Chandipur, Odisha. DRDO publicly characterised it as meeting
-  basic objectives, but independent reporting (Zeenews, Defense Update) treated it as a failed
-  maiden flight.
+  The Hindu reported that DRDO considered the basic objectives met despite the abort.
+  Defense Update classified the maiden flight as a failure.
 sources:
   - title: First Nirbhay Cruise Missile Test Fails
     publisher: Defense Update
@@ -25,13 +24,12 @@ sources:
     url: https://defense-update.com/20130312_india-sets-for-first-nirbhay-cruise-missile-test.html
     date: "2013-03-12"
     accessed: "2026-06-16"
-  - title: Cruise missile 'Nirbhay' fails on maiden flight
-    publisher: Zee News
+  - title: Nirbhay strays from flight path, aborted
+    publisher: The Hindu
     tier: indian-news
-    url: >-
-      https://zeenews.india.com/news/nation/cruise-missile-nirbhay-fails-on-maiden-flight_834767.html/amp
+    url: https://www.thehindu.com/news/national/nirbhay-strays-from-flight-path-aborted/article4500527.ece
     date: "2013-03-12"
-    accessed: "2026-06-16"
+    accessed: "2026-12-25"
   - title: Nirbhay (missile profile, flight-test history)
     publisher: CSIS Missile Threat
     tier: foreign-news
